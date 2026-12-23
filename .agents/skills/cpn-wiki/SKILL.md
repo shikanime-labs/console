@@ -1,8 +1,8 @@
 ---
 name: cpn-wiki
-description:
-  "Use when editing the repository wiki: Home stays the index, one owner per
-  page, direct push without PR, clone the .wiki.git remote first."
+description: >-
+  Use when editing the repository wiki: Home stays the index, one owner per
+  page, direct push without PR, clone the .wiki.git remote first.
 license: Apache-2.0
 metadata:
   version: 1.0.0

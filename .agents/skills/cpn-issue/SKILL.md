@@ -1,8 +1,8 @@
 ---
 name: cpn-issue
-description:
-  "Use when drafting or revising issue titles and descriptions, opening,
-  triaging, or closing an issue in this repo."
+description: >-
+  Use when drafting or revising issue titles and descriptions, opening,
+  triaging, or closing an issue in this repo.
 license: Apache-2.0
 metadata:
   version: 1.4.2
